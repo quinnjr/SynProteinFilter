@@ -1,0 +1,2 @@
+Prefix plugins/SynProteinFilter/example
+Plugin SynProteinFilter inputfile parameters.synprotein.txt outputfile alpha_syn_total.csv

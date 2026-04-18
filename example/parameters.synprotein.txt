@@ -1,0 +1,5 @@
+input	demo_proteinGroups.txt
+accession	P37840
+form	total
+normalize	log2
+feature_name	alpha_synuclein_total
