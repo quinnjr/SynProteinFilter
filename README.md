@@ -41,10 +41,16 @@ changes):
 
 ## Example
 
+Symlink this repo into `PluMA/plugins/` (see `Parkinsons/README.md`), then run
+the pipeline via the compiled `pluma` binary from the `PluMA/` root:
+
 ```
-cd /home/joseph/PluMA
-python3 -c "import sys; sys.path.insert(0, '.'); \
-  import runSynExample as r; r.run('plugins/SynProteinFilter/example/config.txt')"
+cd PluMA/plugins
+ln -sfn ../../SynProteinFilter SynProteinFilter
+
+cd ..
+scons
+./pluma plugins/SynProteinFilter/example/config.txt
 ```
 
 See `example/` for a synthetic MaxQuant-style fixture with 3 PD and 3 control
